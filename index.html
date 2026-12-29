@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c47a85">
+  <meta name="description" content="A little birthday surprise made with love for Zehrish Appi.">
+  <title>For Zehrish Appi — A Birthday Keepsake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <main id="experience" class="experience">
+    <!-- Opening scene: this is the gift-box entrance, before the two scrapbook pages. -->
+    <section class="screen intro-screen is-active" id="introScreen" aria-labelledby="introTitle">
+      <div class="intro-topline"><span class="tiny-heart">♥</span> A LITTLE SOMETHING, MADE WITH LOVE <span class="tiny-heart">♥</span></div>
+      <div class="intro-copy">
+        <p class="eyebrow">30 DECEMBER · A DAY FOR YOU</p>
+        <h1 id="introTitle">A little birthday<br><em>surprise</em> for<br><span>Zehrish Appi</span></h1>
+        <p class="intro-subtitle">Ekta chotto upohar, shudhu apnar jonno.</p>
+      </div>
+
+      <button class="gift-button" id="openGiftButton" type="button" aria-label="Open your birthday gift and enter the website">
+        <span class="gift-halo" aria-hidden="true"></span>
+        <span class="gift-box" aria-hidden="true">
+          <span class="gift-lid"><span class="bow bow-left"></span><span class="bow bow-right"></span><span class="bow-knot"></span></span>
+          <span class="gift-body"><span class="gift-ribbon"></span></span>
+        </span>
+        <span class="gift-open-label">OPEN YOUR GIFT <span aria-hidden="true">↗</span></span>
+      </button>
+      <p class="intro-footnote">Take a little moment. This one is just for you.</p>
+      <span class="corner-flower flower-a" aria-hidden="true">✿</span>
+      <span class="corner-flower flower-b" aria-hidden="true">✽</span>
+      <span class="corner-sparkle sparkle-a" aria-hidden="true">✧</span>
+      <span class="corner-sparkle sparkle-b" aria-hidden="true">✦</span>
+    </section>
+
+    <!-- Page 1: envelope + typewriter letter. -->
+    <section class="screen letter-screen" id="letterScreen" aria-labelledby="letterPageTitle" hidden>
+      <header class="page-header">
+        <div class="brand-mark"><span class="brand-flower">✿</span><span>THE LITTLE KEEPSAKE</span></div>
+        <div class="page-number">01 <span>/</span> 02</div>
+      </header>
+      <div class="page-intro">
+        <p class="eyebrow">A LETTER, SEALED WITH AFFECTION</p>
+        <h2 id="letterPageTitle">A note for <em>you.</em></h2>
+        <p class="page-subtitle">Kichu kotha chilo, tai ei chotto chithi.</p>
+      </div>
+
+      <div class="envelope-area" id="envelopeArea">
+        <div class="envelope-shadow" aria-hidden="true"></div>
+        <button class="envelope" id="openEnvelopeButton" type="button" aria-label="Open the sealed birthday letter">
+          <span class="letter-peek" aria-hidden="true"><span>For Zehrish Appi</span><i>♥</i></span>
+          <span class="envelope-back" aria-hidden="true"></span>
+          <span class="envelope-front-left" aria-hidden="true"></span>
+          <span class="envelope-front-right" aria-hidden="true"></span>
+          <span class="envelope-front-bottom" aria-hidden="true"></span>
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="wax-seal" aria-hidden="true">N</span>
+          <span class="envelope-stamp" aria-hidden="true"><span>30</span><small>DEC</small></span>
+        </button>
+        <p class="envelope-caption" id="envelopeCaption">TAP THE SEAL TO OPEN</p>
+      </div>
+
+      <article class="letter-card" id="letterCard" aria-label="Birthday letter" hidden>
+        <div class="letter-paper-edge" aria-hidden="true"></div>
+        <div class="letter-card-inner">
+          <div class="letter-heading-row"><span>PERSONAL LETTER</span><span>NO. 01</span></div>
+          <div class="letter-rule"><span>✦</span></div>
+          <h3 class="letter-title">Happy Birthday,<br><em>Zehrish Appi!</em> <span class="letter-heart">♡</span></h3>
+          <div class="letter-body" id="letterBody" aria-live="polite"></div>
+          <button class="show-letter-button" id="showFullLetterButton" type="button" hidden>SHOW FULL LETTER</button>
+          <div class="letter-signoff" id="letterSignoff" hidden>
+            <span>With love,</span>
+            <strong>Nadvi</strong>
+            <i aria-hidden="true">♡</i>
+          </div>
+          <div class="letter-bottom-mark"><span>MADE WITH LOVE</span><span>30 · 12</span></div>
+        </div>
+      </article>
+
+      <div class="next-surprise-wrap" id="nextSurpriseWrap" hidden>
+        <p>Chithita pora shesh? Apnar jonno aro ekta chotto surprise ache...</p>
+        <button class="primary-button" id="goToCakeButton" type="button">ONE MORE SURPRISE <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="page-footer"><span>WITH WARMTH & GOOD WISHES</span><span>✿</span><span>FROM NADVI</span></div>
+    </section>
+
+    <!-- Page 2: virtual cake + candle interaction. -->
+    <section class="screen cake-screen" id="cakeScreen" aria-labelledby="cakePageTitle" hidden>
+      <header class="page-header">
+        <div class="brand-mark"><span class="brand-flower">✿</span><span>A LITTLE CELEBRATION</span></div>
+        <div class="page-number">02 <span>/</span> 02</div>
+      </header>
+      <div class="cake-page-content">
+        <p class="eyebrow">THE SWEETEST PART OF THE DAY</p>
+        <h2 id="cakePageTitle">Make a <em>wish.</em></h2>
+        <p class="cake-intro-copy">Chokh bondho kore ekta shundor wish korun.<br>Ei muhurto-ta shudhu apnar.</p>
+
+        <div class="cake-scene" id="cakeScene">
+          <span class="cake-spark cake-spark-one" aria-hidden="true">✧</span>
+          <span class="cake-spark cake-spark-two" aria-hidden="true">✦</span>
+          <span class="cake-spark cake-spark-three" aria-hidden="true">✧</span>
+          <div class="cake-flower flower-left" aria-hidden="true">✿</div>
+          <div class="cake-flower flower-right" aria-hidden="true">✿</div>
+          <div class="candles" id="candles" aria-label="Five lit birthday candles">
+            <span class="candle candle-one"><i class="flame"></i><b></b></span>
+            <span class="candle candle-two"><i class="flame"></i><b></b></span>
+            <span class="candle candle-three"><i class="flame"></i><b></b></span>
+            <span class="candle candle-four"><i class="flame"></i><b></b></span>
+            <span class="candle candle-five"><i class="flame"></i><b></b></span>
+          </div>
+          <div class="cake-top"><span class="icing-drip drip-one"></span><span class="icing-drip drip-two"></span><span class="icing-drip drip-three"></span><span class="cake-berries">✿ · ✿</span></div>
+          <div class="cake-body">
+            <div class="cake-side-decoration"><span>✧</span><span>♡</span><span>✧</span></div>
+            <div class="cake-inscription">Happy Birthday<br><strong>Zehrish Appi</strong><small>30 December</small></div>
+          </div>
+          <div class="cake-plate"></div>
+          <div class="cake-shadow"></div>
+        </div>
+        <p class="candle-instruction" id="candleInstruction">Whenever you're ready, tap the button to blow out the candles.</p>
+        <button class="primary-button wish-button" id="makeWishButton" type="button">MAKE A WISH <span aria-hidden="true">✧</span></button>
+
+        <div class="final-wish" id="finalWish" hidden>
+          <div class="final-divider"><span>✿</span></div>
+          <p class="final-kicker">A LITTLE WISH FROM NADVI</p>
+          <h3>May all your wishes<br><em>find their way to you.</em></h3>
+          <p class="final-dua">Allah apnar protita din shukh, shanti, susthota ar borkote bhoriye din. Apnar shopnogulo shundor bhabe puron hok, ar jiboner protita notun oddhay niye ashuk onek anondo o success.</p>
+          <p class="final-treat">Ar haan, birthday treat-ta kintu ekhono due! <span>😌</span></p>
+          <p class="final-signature">Onek bhalobasha ar doa roilo — <strong>Nadvi</strong> ♡</p>
+        </div>
+      </div>
+      <div class="page-footer"><span>MAKE A WISH</span><span>✿</span><span>KEEP SMILING</span></div>
+    </section>
+  </main>
+
+  <!-- The player stays available across both scrapbook pages. -->
+  <aside class="music-widget" id="musicWidget" aria-label="Birthday instrumental music player" hidden>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Pause music" title="Play or pause music"><span class="music-note">♫</span><span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    <div class="music-meta"><span class="music-label">A LITTLE MELODY</span><span class="music-track" id="musicStatus">Birthday instrumental</span></div>
+    <div class="music-progress" aria-hidden="true"><span id="musicProgress"></span></div>
+  </aside>
+  <audio id="birthdayAudio" src="assets/music/birthday-instrumental.mp3" preload="none" loop></audio>
+
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

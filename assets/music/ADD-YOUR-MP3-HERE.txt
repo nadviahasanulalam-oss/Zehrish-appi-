@@ -1,0 +1,5 @@
+Place your birthday instrumental MP3 in this folder and name it exactly:
+
+birthday-instrumental.mp3
+
+The website already points to this exact filename.
